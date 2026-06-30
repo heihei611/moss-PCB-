@@ -1,0 +1,222 @@
+Dependencies for Project 'Moss_Controller_SPL', Target 'Moss_Controller_SPL': (DO NOT MODIFY !)
+CompilerVersion: 5060960::V5.06 update 7 (build 960)::.\ARMCC
+F (..\User\Src\main.c)(0x6A2D1C4B)(-c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ..\User\Inc -I ..\Libraries\CMSIS\Core\Include -I ..\Libraries\CMSIS\Device\Include -I ..\Libraries\STM32F10x_StdPeriph_Driver\inc -I ..\User\Src --C99-ID:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.0\Device\Include-D__UVISION_VERSION="540" -DSTM32F10X_MD -DSTM32F10X_MD-o objects\main.o --omf_browse objects\main.crf --depend objects\main.d)
+I (..\User\Inc\app.h)(0x6A2CF276)
+I (..\User\Inc\app_config.h)(0x6A2EA7BC)
+I (..\User\Inc\board.h)(0x6A2D03F8)
+I (..\Libraries\CMSIS\Device\Include\stm32f10x.h)(0x6A2CF128)
+I (..\Libraries\CMSIS\Device\Include\stm32f103xb.h)(0x66C0331F)
+I (..\Libraries\CMSIS\Core\Include\core_cm3.h)(0x66C03315)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (..\Libraries\CMSIS\Core\Include\cmsis_version.h)(0x66C03315)
+I (..\Libraries\CMSIS\Core\Include\cmsis_compiler.h)(0x66C03315)
+I (..\Libraries\CMSIS\Core\Include\cmsis_armcc.h)(0x66C03315)
+I (..\Libraries\CMSIS\Device\Include\system_stm32f1xx.h)(0x66C0331F)
+F (..\User\Src\app.c)(0x6A2EAE6D)(-c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ..\User\Inc -I ..\Libraries\CMSIS\Core\Include -I ..\Libraries\CMSIS\Device\Include -I ..\Libraries\STM32F10x_StdPeriph_Driver\inc -I ..\User\Src --C99-ID:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.0\Device\Include-D__UVISION_VERSION="540" -DSTM32F10X_MD -DSTM32F10X_MD-o objects\app.o --omf_browse objects\app.crf --depend objects\app.d)
+I (..\User\Inc\app.h)(0x6A2CF276)
+I (..\User\Inc\actuators.h)(0x6A2CF216)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (..\User\Inc\app_config.h)(0x6A2EA7BC)
+I (..\User\Inc\board.h)(0x6A2D03F8)
+I (..\Libraries\CMSIS\Device\Include\stm32f10x.h)(0x6A2CF128)
+I (..\Libraries\CMSIS\Device\Include\stm32f103xb.h)(0x66C0331F)
+I (..\Libraries\CMSIS\Core\Include\core_cm3.h)(0x66C03315)
+I (..\Libraries\CMSIS\Core\Include\cmsis_version.h)(0x66C03315)
+I (..\Libraries\CMSIS\Core\Include\cmsis_compiler.h)(0x66C03315)
+I (..\Libraries\CMSIS\Core\Include\cmsis_armcc.h)(0x66C03315)
+I (..\Libraries\CMSIS\Device\Include\system_stm32f1xx.h)(0x66C0331F)
+I (..\User\Inc\debug_console.h)(0x6A2CF216)
+I (..\User\Inc\delay.h)(0x6A2D1AF0)
+I (..\User\Inc\dht11.h)(0x6A2D22DE)
+I (..\User\Inc\lcd12832.h)(0x6A2CF276)
+I (..\User\Inc\lighting.h)(0x6A2E75F3)
+I (..\User\Inc\sensors.h)(0x6A2CF216)
+I (..\Libraries\CMSIS\Device\Include\system_stm32f10x.h)(0x6A2CF128)
+I (..\Libraries\STM32F10x_StdPeriph_Driver\inc\stm32f10x_gpio.h)(0x6A2CF128)
+I (D:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5E8E3CC2)
+I (D:\Keil_v5\ARM\ARMCC\include\string.h)(0x5E8E3CC2)
+F (..\User\Src\board.c)(0x6A2E7136)(-c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ..\User\Inc -I ..\Libraries\CMSIS\Core\Include -I ..\Libraries\CMSIS\Device\Include -I ..\Libraries\STM32F10x_StdPeriph_Driver\inc -I ..\User\Src --C99-ID:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.0\Device\Include-D__UVISION_VERSION="540" -DSTM32F10X_MD -DSTM32F10X_MD-o objects\board.o --omf_browse objects\board.crf --depend objects\board.d)
+I (..\User\Inc\board.h)(0x6A2D03F8)
+I (..\Libraries\CMSIS\Device\Include\stm32f10x.h)(0x6A2CF128)
+I (..\Libraries\CMSIS\Device\Include\stm32f103xb.h)(0x66C0331F)
+I (..\Libraries\CMSIS\Core\Include\core_cm3.h)(0x66C03315)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (..\Libraries\CMSIS\Core\Include\cmsis_version.h)(0x66C03315)
+I (..\Libraries\CMSIS\Core\Include\cmsis_compiler.h)(0x66C03315)
+I (..\Libraries\CMSIS\Core\Include\cmsis_armcc.h)(0x66C03315)
+I (..\Libraries\CMSIS\Device\Include\system_stm32f1xx.h)(0x66C0331F)
+I (..\User\Inc\delay.h)(0x6A2D1AF0)
+I (..\User\Inc\stm32f10x_conf.h)(0x6A2CF1CE)
+I (..\Libraries\STM32F10x_StdPeriph_Driver\inc\stm32f10x_adc.h)(0x6A2CF128)
+I (..\Libraries\STM32F10x_StdPeriph_Driver\inc\stm32f10x_gpio.h)(0x6A2CF128)
+I (..\Libraries\STM32F10x_StdPeriph_Driver\inc\stm32f10x_i2c.h)(0x6A2CF128)
+I (..\Libraries\STM32F10x_StdPeriph_Driver\inc\stm32f10x_rcc.h)(0x6A2D03F8)
+I (..\Libraries\STM32F10x_StdPeriph_Driver\inc\stm32f10x_tim.h)(0x6A2CF128)
+I (..\Libraries\STM32F10x_StdPeriph_Driver\inc\stm32f10x_usart.h)(0x6A2CF128)
+F (..\User\Src\delay.c)(0x6A2D1AF0)(-c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ..\User\Inc -I ..\Libraries\CMSIS\Core\Include -I ..\Libraries\CMSIS\Device\Include -I ..\Libraries\STM32F10x_StdPeriph_Driver\inc -I ..\User\Src --C99-ID:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.0\Device\Include-D__UVISION_VERSION="540" -DSTM32F10X_MD -DSTM32F10X_MD-o objects\delay.o --omf_browse objects\delay.crf --depend objects\delay.d)
+I (..\User\Inc\delay.h)(0x6A2D1AF0)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (..\Libraries\CMSIS\Device\Include\stm32f10x.h)(0x6A2CF128)
+I (..\Libraries\CMSIS\Device\Include\stm32f103xb.h)(0x66C0331F)
+I (..\Libraries\CMSIS\Core\Include\core_cm3.h)(0x66C03315)
+I (..\Libraries\CMSIS\Core\Include\cmsis_version.h)(0x66C03315)
+I (..\Libraries\CMSIS\Core\Include\cmsis_compiler.h)(0x66C03315)
+I (..\Libraries\CMSIS\Core\Include\cmsis_armcc.h)(0x66C03315)
+I (..\Libraries\CMSIS\Device\Include\system_stm32f1xx.h)(0x66C0331F)
+F (..\User\Src\debug_console.c)(0x6A2D1AF0)(-c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ..\User\Inc -I ..\Libraries\CMSIS\Core\Include -I ..\Libraries\CMSIS\Device\Include -I ..\Libraries\STM32F10x_StdPeriph_Driver\inc -I ..\User\Src --C99-ID:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.0\Device\Include-D__UVISION_VERSION="540" -DSTM32F10X_MD -DSTM32F10X_MD-o objects\debug_console.o --omf_browse objects\debug_console.crf --depend objects\debug_console.d)
+I (..\User\Inc\debug_console.h)(0x6A2CF216)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (..\User\Inc\board.h)(0x6A2D03F8)
+I (..\Libraries\CMSIS\Device\Include\stm32f10x.h)(0x6A2CF128)
+I (..\Libraries\CMSIS\Device\Include\stm32f103xb.h)(0x66C0331F)
+I (..\Libraries\CMSIS\Core\Include\core_cm3.h)(0x66C03315)
+I (..\Libraries\CMSIS\Core\Include\cmsis_version.h)(0x66C03315)
+I (..\Libraries\CMSIS\Core\Include\cmsis_compiler.h)(0x66C03315)
+I (..\Libraries\CMSIS\Core\Include\cmsis_armcc.h)(0x66C03315)
+I (..\Libraries\CMSIS\Device\Include\system_stm32f1xx.h)(0x66C0331F)
+I (..\Libraries\STM32F10x_StdPeriph_Driver\inc\stm32f10x_usart.h)(0x6A2CF128)
+I (D:\Keil_v5\ARM\ARMCC\include\stdarg.h)(0x5E8E3CC2)
+I (D:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5E8E3CC2)
+F (..\User\Src\sensors.c)(0x6A2CF216)(-c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ..\User\Inc -I ..\Libraries\CMSIS\Core\Include -I ..\Libraries\CMSIS\Device\Include -I ..\Libraries\STM32F10x_StdPeriph_Driver\inc -I ..\User\Src --C99-ID:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.0\Device\Include-D__UVISION_VERSION="540" -DSTM32F10X_MD -DSTM32F10X_MD-o objects\sensors.o --omf_browse objects\sensors.crf --depend objects\sensors.d)
+I (..\User\Inc\sensors.h)(0x6A2CF216)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (..\User\Inc\board.h)(0x6A2D03F8)
+I (..\Libraries\CMSIS\Device\Include\stm32f10x.h)(0x6A2CF128)
+I (..\Libraries\CMSIS\Device\Include\stm32f103xb.h)(0x66C0331F)
+I (..\Libraries\CMSIS\Core\Include\core_cm3.h)(0x66C03315)
+I (..\Libraries\CMSIS\Core\Include\cmsis_version.h)(0x66C03315)
+I (..\Libraries\CMSIS\Core\Include\cmsis_compiler.h)(0x66C03315)
+I (..\Libraries\CMSIS\Core\Include\cmsis_armcc.h)(0x66C03315)
+I (..\Libraries\CMSIS\Device\Include\system_stm32f1xx.h)(0x66C0331F)
+I (..\Libraries\STM32F10x_StdPeriph_Driver\inc\stm32f10x_adc.h)(0x6A2CF128)
+F (..\User\Src\dht11.c)(0x6A2D22DE)(-c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ..\User\Inc -I ..\Libraries\CMSIS\Core\Include -I ..\Libraries\CMSIS\Device\Include -I ..\Libraries\STM32F10x_StdPeriph_Driver\inc -I ..\User\Src --C99-ID:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.0\Device\Include-D__UVISION_VERSION="540" -DSTM32F10X_MD -DSTM32F10X_MD-o objects\dht11.o --omf_browse objects\dht11.crf --depend objects\dht11.d)
+I (..\User\Inc\dht11.h)(0x6A2D22DE)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (..\User\Inc\board.h)(0x6A2D03F8)
+I (..\Libraries\CMSIS\Device\Include\stm32f10x.h)(0x6A2CF128)
+I (..\Libraries\CMSIS\Device\Include\stm32f103xb.h)(0x66C0331F)
+I (..\Libraries\CMSIS\Core\Include\core_cm3.h)(0x66C03315)
+I (..\Libraries\CMSIS\Core\Include\cmsis_version.h)(0x66C03315)
+I (..\Libraries\CMSIS\Core\Include\cmsis_compiler.h)(0x66C03315)
+I (..\Libraries\CMSIS\Core\Include\cmsis_armcc.h)(0x66C03315)
+I (..\Libraries\CMSIS\Device\Include\system_stm32f1xx.h)(0x66C0331F)
+I (..\User\Inc\delay.h)(0x6A2D1AF0)
+I (..\Libraries\STM32F10x_StdPeriph_Driver\inc\stm32f10x_gpio.h)(0x6A2CF128)
+F (..\User\Src\lcd12832.c)(0x6A2CF422)(-c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ..\User\Inc -I ..\Libraries\CMSIS\Core\Include -I ..\Libraries\CMSIS\Device\Include -I ..\Libraries\STM32F10x_StdPeriph_Driver\inc -I ..\User\Src --C99-ID:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.0\Device\Include-D__UVISION_VERSION="540" -DSTM32F10X_MD -DSTM32F10X_MD-o objects\lcd12832.o --omf_browse objects\lcd12832.crf --depend objects\lcd12832.d)
+I (..\User\Inc\lcd12832.h)(0x6A2CF276)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (..\User\Inc\app_config.h)(0x6A2EA7BC)
+I (..\User\Inc\delay.h)(0x6A2D1AF0)
+I (..\Libraries\STM32F10x_StdPeriph_Driver\inc\stm32f10x_i2c.h)(0x6A2CF128)
+I (..\Libraries\CMSIS\Device\Include\stm32f10x.h)(0x6A2CF128)
+I (..\Libraries\CMSIS\Device\Include\stm32f103xb.h)(0x66C0331F)
+I (..\Libraries\CMSIS\Core\Include\core_cm3.h)(0x66C03315)
+I (..\Libraries\CMSIS\Core\Include\cmsis_version.h)(0x66C03315)
+I (..\Libraries\CMSIS\Core\Include\cmsis_compiler.h)(0x66C03315)
+I (..\Libraries\CMSIS\Core\Include\cmsis_armcc.h)(0x66C03315)
+I (..\Libraries\CMSIS\Device\Include\system_stm32f1xx.h)(0x66C0331F)
+I (D:\Keil_v5\ARM\ARMCC\include\ctype.h)(0x5E8E3CC2)
+I (D:\Keil_v5\ARM\ARMCC\include\string.h)(0x5E8E3CC2)
+F (..\User\Src\lighting.c)(0x6A2E79AB)(-c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ..\User\Inc -I ..\Libraries\CMSIS\Core\Include -I ..\Libraries\CMSIS\Device\Include -I ..\Libraries\STM32F10x_StdPeriph_Driver\inc -I ..\User\Src --C99-ID:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.0\Device\Include-D__UVISION_VERSION="540" -DSTM32F10X_MD -DSTM32F10X_MD-o objects\lighting.o --omf_browse objects\lighting.crf --depend objects\lighting.d)
+I (..\User\Inc\lighting.h)(0x6A2E75F3)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (..\User\Inc\board.h)(0x6A2D03F8)
+I (..\Libraries\CMSIS\Device\Include\stm32f10x.h)(0x6A2CF128)
+I (..\Libraries\CMSIS\Device\Include\stm32f103xb.h)(0x66C0331F)
+I (..\Libraries\CMSIS\Core\Include\core_cm3.h)(0x66C03315)
+I (..\Libraries\CMSIS\Core\Include\cmsis_version.h)(0x66C03315)
+I (..\Libraries\CMSIS\Core\Include\cmsis_compiler.h)(0x66C03315)
+I (..\Libraries\CMSIS\Core\Include\cmsis_armcc.h)(0x66C03315)
+I (..\Libraries\CMSIS\Device\Include\system_stm32f1xx.h)(0x66C0331F)
+I (..\Libraries\STM32F10x_StdPeriph_Driver\inc\stm32f10x_gpio.h)(0x6A2CF128)
+I (..\Libraries\STM32F10x_StdPeriph_Driver\inc\stm32f10x_tim.h)(0x6A2CF128)
+F (..\User\Src\actuators.c)(0x6A2CF216)(-c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ..\User\Inc -I ..\Libraries\CMSIS\Core\Include -I ..\Libraries\CMSIS\Device\Include -I ..\Libraries\STM32F10x_StdPeriph_Driver\inc -I ..\User\Src --C99-ID:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.0\Device\Include-D__UVISION_VERSION="540" -DSTM32F10X_MD -DSTM32F10X_MD-o objects\actuators.o --omf_browse objects\actuators.crf --depend objects\actuators.d)
+I (..\User\Inc\actuators.h)(0x6A2CF216)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (..\User\Inc\app_config.h)(0x6A2EA7BC)
+I (..\User\Inc\board.h)(0x6A2D03F8)
+I (..\Libraries\CMSIS\Device\Include\stm32f10x.h)(0x6A2CF128)
+I (..\Libraries\CMSIS\Device\Include\stm32f103xb.h)(0x66C0331F)
+I (..\Libraries\CMSIS\Core\Include\core_cm3.h)(0x66C03315)
+I (..\Libraries\CMSIS\Core\Include\cmsis_version.h)(0x66C03315)
+I (..\Libraries\CMSIS\Core\Include\cmsis_compiler.h)(0x66C03315)
+I (..\Libraries\CMSIS\Core\Include\cmsis_armcc.h)(0x66C03315)
+I (..\Libraries\CMSIS\Device\Include\system_stm32f1xx.h)(0x66C0331F)
+I (..\User\Inc\delay.h)(0x6A2D1AF0)
+I (..\Libraries\STM32F10x_StdPeriph_Driver\inc\stm32f10x_gpio.h)(0x6A2CF128)
+F (..\User\Src\stm32f10x_it.c)(0x6A2CF276)(-c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ..\User\Inc -I ..\Libraries\CMSIS\Core\Include -I ..\Libraries\CMSIS\Device\Include -I ..\Libraries\STM32F10x_StdPeriph_Driver\inc -I ..\User\Src --C99-ID:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.0\Device\Include-D__UVISION_VERSION="540" -DSTM32F10X_MD -DSTM32F10X_MD-o objects\stm32f10x_it.o --omf_browse objects\stm32f10x_it.crf --depend objects\stm32f10x_it.d)
+I (..\User\Inc\delay.h)(0x6A2D1AF0)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+F (..\Libraries\STM32F10x_StdPeriph_Driver\src\stm32f10x_rcc.c)(0x6A2D1AF0)(-c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ..\User\Inc -I ..\Libraries\CMSIS\Core\Include -I ..\Libraries\CMSIS\Device\Include -I ..\Libraries\STM32F10x_StdPeriph_Driver\inc -I ..\User\Src --C99-ID:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.0\Device\Include-D__UVISION_VERSION="540" -DSTM32F10X_MD -DSTM32F10X_MD-o objects\stm32f10x_rcc.o --omf_browse objects\stm32f10x_rcc.crf --depend objects\stm32f10x_rcc.d)
+I (..\Libraries\STM32F10x_StdPeriph_Driver\inc\stm32f10x_rcc.h)(0x6A2D03F8)
+I (..\Libraries\CMSIS\Device\Include\stm32f10x.h)(0x6A2CF128)
+I (..\Libraries\CMSIS\Device\Include\stm32f103xb.h)(0x66C0331F)
+I (..\Libraries\CMSIS\Core\Include\core_cm3.h)(0x66C03315)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (..\Libraries\CMSIS\Core\Include\cmsis_version.h)(0x66C03315)
+I (..\Libraries\CMSIS\Core\Include\cmsis_compiler.h)(0x66C03315)
+I (..\Libraries\CMSIS\Core\Include\cmsis_armcc.h)(0x66C03315)
+I (..\Libraries\CMSIS\Device\Include\system_stm32f1xx.h)(0x66C0331F)
+F (..\Libraries\STM32F10x_StdPeriph_Driver\src\stm32f10x_gpio.c)(0x6A2CF18B)(-c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ..\User\Inc -I ..\Libraries\CMSIS\Core\Include -I ..\Libraries\CMSIS\Device\Include -I ..\Libraries\STM32F10x_StdPeriph_Driver\inc -I ..\User\Src --C99-ID:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.0\Device\Include-D__UVISION_VERSION="540" -DSTM32F10X_MD -DSTM32F10X_MD-o objects\stm32f10x_gpio.o --omf_browse objects\stm32f10x_gpio.crf --depend objects\stm32f10x_gpio.d)
+I (..\Libraries\STM32F10x_StdPeriph_Driver\inc\stm32f10x_gpio.h)(0x6A2CF128)
+I (..\Libraries\CMSIS\Device\Include\stm32f10x.h)(0x6A2CF128)
+I (..\Libraries\CMSIS\Device\Include\stm32f103xb.h)(0x66C0331F)
+I (..\Libraries\CMSIS\Core\Include\core_cm3.h)(0x66C03315)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (..\Libraries\CMSIS\Core\Include\cmsis_version.h)(0x66C03315)
+I (..\Libraries\CMSIS\Core\Include\cmsis_compiler.h)(0x66C03315)
+I (..\Libraries\CMSIS\Core\Include\cmsis_armcc.h)(0x66C03315)
+I (..\Libraries\CMSIS\Device\Include\system_stm32f1xx.h)(0x66C0331F)
+F (..\Libraries\STM32F10x_StdPeriph_Driver\src\stm32f10x_usart.c)(0x6A2CF18B)(-c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ..\User\Inc -I ..\Libraries\CMSIS\Core\Include -I ..\Libraries\CMSIS\Device\Include -I ..\Libraries\STM32F10x_StdPeriph_Driver\inc -I ..\User\Src --C99-ID:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.0\Device\Include-D__UVISION_VERSION="540" -DSTM32F10X_MD -DSTM32F10X_MD-o objects\stm32f10x_usart.o --omf_browse objects\stm32f10x_usart.crf --depend objects\stm32f10x_usart.d)
+I (..\Libraries\STM32F10x_StdPeriph_Driver\inc\stm32f10x_usart.h)(0x6A2CF128)
+I (..\Libraries\CMSIS\Device\Include\stm32f10x.h)(0x6A2CF128)
+I (..\Libraries\CMSIS\Device\Include\stm32f103xb.h)(0x66C0331F)
+I (..\Libraries\CMSIS\Core\Include\core_cm3.h)(0x66C03315)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (..\Libraries\CMSIS\Core\Include\cmsis_version.h)(0x66C03315)
+I (..\Libraries\CMSIS\Core\Include\cmsis_compiler.h)(0x66C03315)
+I (..\Libraries\CMSIS\Core\Include\cmsis_armcc.h)(0x66C03315)
+I (..\Libraries\CMSIS\Device\Include\system_stm32f1xx.h)(0x66C0331F)
+I (..\Libraries\STM32F10x_StdPeriph_Driver\inc\stm32f10x_rcc.h)(0x6A2D03F8)
+F (..\Libraries\STM32F10x_StdPeriph_Driver\src\stm32f10x_adc.c)(0x6A2CF18B)(-c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ..\User\Inc -I ..\Libraries\CMSIS\Core\Include -I ..\Libraries\CMSIS\Device\Include -I ..\Libraries\STM32F10x_StdPeriph_Driver\inc -I ..\User\Src --C99-ID:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.0\Device\Include-D__UVISION_VERSION="540" -DSTM32F10X_MD -DSTM32F10X_MD-o objects\stm32f10x_adc.o --omf_browse objects\stm32f10x_adc.crf --depend objects\stm32f10x_adc.d)
+I (..\Libraries\STM32F10x_StdPeriph_Driver\inc\stm32f10x_adc.h)(0x6A2CF128)
+I (..\Libraries\CMSIS\Device\Include\stm32f10x.h)(0x6A2CF128)
+I (..\Libraries\CMSIS\Device\Include\stm32f103xb.h)(0x66C0331F)
+I (..\Libraries\CMSIS\Core\Include\core_cm3.h)(0x66C03315)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (..\Libraries\CMSIS\Core\Include\cmsis_version.h)(0x66C03315)
+I (..\Libraries\CMSIS\Core\Include\cmsis_compiler.h)(0x66C03315)
+I (..\Libraries\CMSIS\Core\Include\cmsis_armcc.h)(0x66C03315)
+I (..\Libraries\CMSIS\Device\Include\system_stm32f1xx.h)(0x66C0331F)
+F (..\Libraries\STM32F10x_StdPeriph_Driver\src\stm32f10x_i2c.c)(0x6A2CF18B)(-c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ..\User\Inc -I ..\Libraries\CMSIS\Core\Include -I ..\Libraries\CMSIS\Device\Include -I ..\Libraries\STM32F10x_StdPeriph_Driver\inc -I ..\User\Src --C99-ID:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.0\Device\Include-D__UVISION_VERSION="540" -DSTM32F10X_MD -DSTM32F10X_MD-o objects\stm32f10x_i2c.o --omf_browse objects\stm32f10x_i2c.crf --depend objects\stm32f10x_i2c.d)
+I (..\Libraries\STM32F10x_StdPeriph_Driver\inc\stm32f10x_i2c.h)(0x6A2CF128)
+I (..\Libraries\CMSIS\Device\Include\stm32f10x.h)(0x6A2CF128)
+I (..\Libraries\CMSIS\Device\Include\stm32f103xb.h)(0x66C0331F)
+I (..\Libraries\CMSIS\Core\Include\core_cm3.h)(0x66C03315)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (..\Libraries\CMSIS\Core\Include\cmsis_version.h)(0x66C03315)
+I (..\Libraries\CMSIS\Core\Include\cmsis_compiler.h)(0x66C03315)
+I (..\Libraries\CMSIS\Core\Include\cmsis_armcc.h)(0x66C03315)
+I (..\Libraries\CMSIS\Device\Include\system_stm32f1xx.h)(0x66C0331F)
+I (..\Libraries\STM32F10x_StdPeriph_Driver\inc\stm32f10x_rcc.h)(0x6A2D03F8)
+F (..\Libraries\STM32F10x_StdPeriph_Driver\src\stm32f10x_tim.c)(0x6A2E7136)(-c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ..\User\Inc -I ..\Libraries\CMSIS\Core\Include -I ..\Libraries\CMSIS\Device\Include -I ..\Libraries\STM32F10x_StdPeriph_Driver\inc -I ..\User\Src --C99-ID:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.0\Device\Include-D__UVISION_VERSION="540" -DSTM32F10X_MD -DSTM32F10X_MD-o objects\stm32f10x_tim.o --omf_browse objects\stm32f10x_tim.crf --depend objects\stm32f10x_tim.d)
+I (..\Libraries\STM32F10x_StdPeriph_Driver\inc\stm32f10x_tim.h)(0x6A2CF128)
+I (..\Libraries\CMSIS\Device\Include\stm32f10x.h)(0x6A2CF128)
+I (..\Libraries\CMSIS\Device\Include\stm32f103xb.h)(0x66C0331F)
+I (..\Libraries\CMSIS\Core\Include\core_cm3.h)(0x66C03315)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (..\Libraries\CMSIS\Core\Include\cmsis_version.h)(0x66C03315)
+I (..\Libraries\CMSIS\Core\Include\cmsis_compiler.h)(0x66C03315)
+I (..\Libraries\CMSIS\Core\Include\cmsis_armcc.h)(0x66C03315)
+I (..\Libraries\CMSIS\Device\Include\system_stm32f1xx.h)(0x66C0331F)
+F (..\Libraries\CMSIS\Device\Source\system_stm32f10x.c)(0x6A2D1AF0)(-c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ..\User\Inc -I ..\Libraries\CMSIS\Core\Include -I ..\Libraries\CMSIS\Device\Include -I ..\Libraries\STM32F10x_StdPeriph_Driver\inc -I ..\User\Src --C99-ID:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.0\Device\Include-D__UVISION_VERSION="540" -DSTM32F10X_MD -DSTM32F10X_MD-o objects\system_stm32f10x.o --omf_browse objects\system_stm32f10x.crf --depend objects\system_stm32f10x.d)
+I (..\Libraries\CMSIS\Device\Include\stm32f10x.h)(0x6A2CF128)
+I (..\Libraries\CMSIS\Device\Include\stm32f103xb.h)(0x66C0331F)
+I (..\Libraries\CMSIS\Core\Include\core_cm3.h)(0x66C03315)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (..\Libraries\CMSIS\Core\Include\cmsis_version.h)(0x66C03315)
+I (..\Libraries\CMSIS\Core\Include\cmsis_compiler.h)(0x66C03315)
+I (..\Libraries\CMSIS\Core\Include\cmsis_armcc.h)(0x66C03315)
+I (..\Libraries\CMSIS\Device\Include\system_stm32f1xx.h)(0x66C0331F)
+I (..\Libraries\CMSIS\Device\Include\system_stm32f10x.h)(0x6A2CF128)
+F (..\Libraries\CMSIS\Device\Startup\ARM\startup_stm32f103xb.s)(0x66C0331F)(--cpu Cortex-M3 -g --apcs=interwork --pd "__MICROLIB SETA 1"-ID:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.0\Device\Include--pd "__UVISION_VERSION SETA 540" --pd "STM32F10X_MD SETA 1"--list listings\startup_stm32f103xb.lst --xref -o objects\startup_stm32f103xb.o --depend objects\startup_stm32f103xb.d)

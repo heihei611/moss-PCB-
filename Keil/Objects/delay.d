@@ -1,0 +1,10 @@
+objects\delay.o: ..\User\Src\delay.c
+objects\delay.o: ..\User\Inc\delay.h
+objects\delay.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+objects\delay.o: ..\Libraries\CMSIS\Device\Include\stm32f10x.h
+objects\delay.o: ..\Libraries\CMSIS\Device\Include\stm32f103xb.h
+objects\delay.o: ..\Libraries\CMSIS\Core\Include\core_cm3.h
+objects\delay.o: ..\Libraries\CMSIS\Core\Include\cmsis_version.h
+objects\delay.o: ..\Libraries\CMSIS\Core\Include\cmsis_compiler.h
+objects\delay.o: ..\Libraries\CMSIS\Core\Include\cmsis_armcc.h
+objects\delay.o: ..\Libraries\CMSIS\Device\Include\system_stm32f1xx.h

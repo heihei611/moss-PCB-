@@ -1,0 +1,15 @@
+objects\lcd12832.o: ..\User\Src\lcd12832.c
+objects\lcd12832.o: ..\User\Inc\lcd12832.h
+objects\lcd12832.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+objects\lcd12832.o: ..\User\Inc\app_config.h
+objects\lcd12832.o: ..\User\Inc\delay.h
+objects\lcd12832.o: ..\Libraries\STM32F10x_StdPeriph_Driver\inc\stm32f10x_i2c.h
+objects\lcd12832.o: ..\Libraries\CMSIS\Device\Include\stm32f10x.h
+objects\lcd12832.o: ..\Libraries\CMSIS\Device\Include\stm32f103xb.h
+objects\lcd12832.o: ..\Libraries\CMSIS\Core\Include\core_cm3.h
+objects\lcd12832.o: ..\Libraries\CMSIS\Core\Include\cmsis_version.h
+objects\lcd12832.o: ..\Libraries\CMSIS\Core\Include\cmsis_compiler.h
+objects\lcd12832.o: ..\Libraries\CMSIS\Core\Include\cmsis_armcc.h
+objects\lcd12832.o: ..\Libraries\CMSIS\Device\Include\system_stm32f1xx.h
+objects\lcd12832.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\ctype.h
+objects\lcd12832.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h

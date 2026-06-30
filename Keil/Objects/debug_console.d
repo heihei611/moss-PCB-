@@ -1,0 +1,14 @@
+objects\debug_console.o: ..\User\Src\debug_console.c
+objects\debug_console.o: ..\User\Inc\debug_console.h
+objects\debug_console.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+objects\debug_console.o: ..\User\Inc\board.h
+objects\debug_console.o: ..\Libraries\CMSIS\Device\Include\stm32f10x.h
+objects\debug_console.o: ..\Libraries\CMSIS\Device\Include\stm32f103xb.h
+objects\debug_console.o: ..\Libraries\CMSIS\Core\Include\core_cm3.h
+objects\debug_console.o: ..\Libraries\CMSIS\Core\Include\cmsis_version.h
+objects\debug_console.o: ..\Libraries\CMSIS\Core\Include\cmsis_compiler.h
+objects\debug_console.o: ..\Libraries\CMSIS\Core\Include\cmsis_armcc.h
+objects\debug_console.o: ..\Libraries\CMSIS\Device\Include\system_stm32f1xx.h
+objects\debug_console.o: ..\Libraries\STM32F10x_StdPeriph_Driver\inc\stm32f10x_usart.h
+objects\debug_console.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdarg.h
+objects\debug_console.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h

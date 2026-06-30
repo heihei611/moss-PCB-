@@ -1,0 +1,10 @@
+objects\system_stm32f10x.o: ..\Libraries\CMSIS\Device\Source\system_stm32f10x.c
+objects\system_stm32f10x.o: ..\Libraries\CMSIS\Device\Include\stm32f10x.h
+objects\system_stm32f10x.o: ..\Libraries\CMSIS\Device\Include\stm32f103xb.h
+objects\system_stm32f10x.o: ..\Libraries\CMSIS\Core\Include\core_cm3.h
+objects\system_stm32f10x.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+objects\system_stm32f10x.o: ..\Libraries\CMSIS\Core\Include\cmsis_version.h
+objects\system_stm32f10x.o: ..\Libraries\CMSIS\Core\Include\cmsis_compiler.h
+objects\system_stm32f10x.o: ..\Libraries\CMSIS\Core\Include\cmsis_armcc.h
+objects\system_stm32f10x.o: ..\Libraries\CMSIS\Device\Include\system_stm32f1xx.h
+objects\system_stm32f10x.o: ..\Libraries\CMSIS\Device\Include\system_stm32f10x.h

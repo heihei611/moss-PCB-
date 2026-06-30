@@ -1,0 +1,12 @@
+objects\main.o: ..\User\Src\main.c
+objects\main.o: ..\User\Inc\app.h
+objects\main.o: ..\User\Inc\app_config.h
+objects\main.o: ..\User\Inc\board.h
+objects\main.o: ..\Libraries\CMSIS\Device\Include\stm32f10x.h
+objects\main.o: ..\Libraries\CMSIS\Device\Include\stm32f103xb.h
+objects\main.o: ..\Libraries\CMSIS\Core\Include\core_cm3.h
+objects\main.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+objects\main.o: ..\Libraries\CMSIS\Core\Include\cmsis_version.h
+objects\main.o: ..\Libraries\CMSIS\Core\Include\cmsis_compiler.h
+objects\main.o: ..\Libraries\CMSIS\Core\Include\cmsis_armcc.h
+objects\main.o: ..\Libraries\CMSIS\Device\Include\system_stm32f1xx.h

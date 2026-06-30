@@ -1,0 +1,23 @@
+*** Using Compiler 'V5.06 update 7 (build 960)', folder: 'D:\Keil_v5\ARM\ARMCC\Bin'
+Build target 'Moss_Controller_SPL'
+compiling main.c...
+..\Libraries\CMSIS\Device\Include\stm32f10x.h(8): warning:  #47-D: incompatible redefinition of macro "STM32F10X_MD" 
+  #define STM32F10X_MD
+..\User\Src\main.c: 1 warning, 0 errors
+compiling actuators.c...
+..\Libraries\CMSIS\Device\Include\stm32f10x.h(8): warning:  #47-D: incompatible redefinition of macro "STM32F10X_MD" 
+  #define STM32F10X_MD
+..\User\Src\actuators.c: 1 warning, 0 errors
+compiling app.c...
+..\Libraries\CMSIS\Device\Include\stm32f10x.h(8): warning:  #47-D: incompatible redefinition of macro "STM32F10X_MD" 
+  #define STM32F10X_MD
+..\User\Src\app.c: 1 warning, 0 errors
+compiling lcd12832.c...
+..\Libraries\CMSIS\Device\Include\stm32f10x.h(8): warning:  #47-D: incompatible redefinition of macro "STM32F10X_MD" 
+  #define STM32F10X_MD
+..\User\Src\lcd12832.c: 1 warning, 0 errors
+linking...
+Program Size: Code=10660 RO-data=880 RW-data=68 ZI-data=1100  
+FromELF: creating hex file...
+"Objects\Moss_Controller_SPL.axf" - 0 Error(s), 4 Warning(s).
+Build Time Elapsed:  00:00:03

@@ -1,0 +1,14 @@
+objects\actuators.o: ..\User\Src\actuators.c
+objects\actuators.o: ..\User\Inc\actuators.h
+objects\actuators.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+objects\actuators.o: ..\User\Inc\app_config.h
+objects\actuators.o: ..\User\Inc\board.h
+objects\actuators.o: ..\Libraries\CMSIS\Device\Include\stm32f10x.h
+objects\actuators.o: ..\Libraries\CMSIS\Device\Include\stm32f103xb.h
+objects\actuators.o: ..\Libraries\CMSIS\Core\Include\core_cm3.h
+objects\actuators.o: ..\Libraries\CMSIS\Core\Include\cmsis_version.h
+objects\actuators.o: ..\Libraries\CMSIS\Core\Include\cmsis_compiler.h
+objects\actuators.o: ..\Libraries\CMSIS\Core\Include\cmsis_armcc.h
+objects\actuators.o: ..\Libraries\CMSIS\Device\Include\system_stm32f1xx.h
+objects\actuators.o: ..\User\Inc\delay.h
+objects\actuators.o: ..\Libraries\STM32F10x_StdPeriph_Driver\inc\stm32f10x_gpio.h

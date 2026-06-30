@@ -1,0 +1,13 @@
+objects\lighting.o: ..\User\Src\lighting.c
+objects\lighting.o: ..\User\Inc\lighting.h
+objects\lighting.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+objects\lighting.o: ..\User\Inc\board.h
+objects\lighting.o: ..\Libraries\CMSIS\Device\Include\stm32f10x.h
+objects\lighting.o: ..\Libraries\CMSIS\Device\Include\stm32f103xb.h
+objects\lighting.o: ..\Libraries\CMSIS\Core\Include\core_cm3.h
+objects\lighting.o: ..\Libraries\CMSIS\Core\Include\cmsis_version.h
+objects\lighting.o: ..\Libraries\CMSIS\Core\Include\cmsis_compiler.h
+objects\lighting.o: ..\Libraries\CMSIS\Core\Include\cmsis_armcc.h
+objects\lighting.o: ..\Libraries\CMSIS\Device\Include\system_stm32f1xx.h
+objects\lighting.o: ..\Libraries\STM32F10x_StdPeriph_Driver\inc\stm32f10x_gpio.h
+objects\lighting.o: ..\Libraries\STM32F10x_StdPeriph_Driver\inc\stm32f10x_tim.h
